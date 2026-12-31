@@ -566,118 +566,86 @@ header {
   transform: translateY(-3px);
 }
 
+
 /* =========================
-KEY ACHIEVEMENTS SECTION
+   PERFORMANCE & KEY METRICS
 ========================= */
 
-.achievements-section {
-  padding: 100px 0;
-  background: #080808;
-  color: #ffffff;
+.metrics-section {
+    padding: 100px 0;
+    background: var(--white);
 }
 
-.achievements-section .section-header {
-  max-width: 700px;
-  margin-bottom: 55px;
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
 }
 
-.achievements-section .section-label {
-  font-size: 12px;
-  letter-spacing: 3px;
-  color: #999999;
-  font-weight: 600;
+.metric-card {
+    padding: 35px 25px;
+    background: var(--light);
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
 }
 
-.achievements-section h2 {
-  font-size: clamp(32px, 5vw, 48px);
-  margin: 15px 0;
-  font-weight: 700;
+.metric-card:hover {
+    transform: translateY(-6px);
+    background: var(--black);
+    border-color: var(--black);
 }
 
-.achievements-section h2 span {
-  color: #999999;
+.metric-card h3 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
 }
 
-.achievements-section .section-header p {
-  color: #aaaaaa;
-  line-height: 1.8;
-  font-size: 15px;
+.metric-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--grey);
+    transition: color 0.3s ease;
 }
 
-.achievements-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+.metric-card:hover h3 {
+    color: var(--white);
 }
 
-.achievement-card {
-  position: relative;
-  padding: 32px 27px;
-  background: #111111;
-  border: 1px solid #292929;
-  border-radius: 12px;
-  transition: all 0.35s ease;
-  overflow: hidden;
+.metric-card:hover p {
+    color: var(--silver);
 }
 
-.achievement-card:hover {
-  transform: translateY(-8px);
-  border-color: #777777;
-  background: #171717;
+/* TABLET */
+@media (max-width: 900px) {
+    .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
-.achievement-number {
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: #666666;
-  margin-bottom: 28px;
+/* MOBILE */
+@media (max-width: 500px) {
+    .metrics-section {
+        padding: 70px 0;
+    }
+
+    .metrics-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .metric-card {
+        padding: 25px 20px;
+    }
+
+    .metric-card h3 {
+        font-size: 30px;
+    }
 }
 
-.achievement-card h3 {
-  font-size: 30px;
-  font-weight: 700;
-  color: #ffffff;
-  margin-bottom: 12px;
-  overflow-wrap: anywhere;
-}
-
-.achievement-card h4 {
-  font-size: 16px;
-  color: #cccccc;
-  margin-bottom: 15px;
-  line-height: 1.5;
-}
-
-.achievement-card p {
-  font-size: 14px;
-  line-height: 1.8;
-  color: #999999;
-  margin: 0;
-}
-
-@media (max-width: 992px) {
-  .achievements-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .achievements-section {
-    padding: 70px 0;
-  }
-
-  .achievements-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .achievement-card {
-    padding: 27px 23px;
-  }
-
-  .achievement-card h3 {
-    font-size: 26px;
-  }
-}
 
 /* =========================
 9. CONTACT
@@ -1324,87 +1292,68 @@ footer {
        KEY ACHIEVEMENTS SECTION
   ========================= -->
 
-  <section id="achievements" class="achievements-section reveal">
-
-    <div class="container">
-
-      <div class="section-header">
-        <span class="section-label">CAREER HIGHLIGHTS</span>
-        <h2>Key <span>Achievements</span></h2>
-        <p>
-          Measurable contributions and professional milestones
-          throughout my journey in SaaS customer support and
-          product operations.
-        </p>
+  
+  <!-- PERFORMANCE & KEY METRICS SECTION -->
+  <section id="achievements" class="metrics-section reveal">
+      <div class="container">
+  
+          <div class="section-label">03 / PERFORMANCE</div>
+  
+          <h2 class="section-title">Performance & Key Metrics</h2>
+  
+          <p class="section-description">
+              A snapshot of my contributions to customer support,
+              client onboarding, product testing and SaaS operations.
+          </p>
+  
+          <div class="divider"></div>
+  
+          <div class="metrics-grid">
+  
+              <div class="metric-card">
+                  <h3>145+</h3>
+                  <p>Average Monthly Tickets Handled</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>8 Min</h3>
+                  <p>Average First Response Time</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>3.5 Hrs</h3>
+                  <p>Average Resolution Time</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>85+</h3>
+                  <p>Customer Onboarding Completed</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>120+</h3>
+                  <p>Users Trained</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>65+</h3>
+                  <p>Bugs Reported & Resolved</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>40+</h3>
+                  <p>Features Tested Before Release</p>
+              </div>
+  
+              <div class="metric-card">
+                  <h3>1,200+</h3>
+                  <p>Total Customer Tickets Resolved</p>
+              </div>
+  
+          </div>
+  
       </div>
-
-      <div class="achievements-grid">
-
-        <!-- Achievement 1 -->
-        <div class="achievement-card">
-          <div class="achievement-number">01</div>
-          <h3>1,200+</h3>
-          <h4>Customer Issues Resolved</h4>
-          <p>
-            Successfully resolved over 1,200 customer queries,
-            technical issues and support requests through
-            phone, email and WhatsApp.
-          </p>
-        </div>
-
-        <!-- Achievement 2 -->
-        <div class="achievement-card">
-          <div class="achievement-number">02</div>
-          <h3>3 Sales</h3>
-          <h4>Product Demonstration Conversions</h4>
-          <p>
-            Contributed to three sales conversions through
-            product demonstrations and customer engagement
-            activities.
-          </p>
-        </div>
-
-        <!-- Achievement 3 -->
-        <div class="achievement-card">
-          <div class="achievement-number">03</div>
-          <h3>₹3,47,292</h3>
-          <h4>Business Generated</h4>
-          <p>
-            Contributed to spare-parts business generation
-            through four months of field visits and customer
-            engagement activities.
-          </p>
-        </div>
-
-        <!-- Achievement 4 -->
-        <div class="achievement-card">
-          <div class="achievement-number">04</div>
-          <h3>Client Success</h3>
-          <h4>Customer Onboarding &amp; Training</h4>
-          <p>
-            Supported customer onboarding, POS demonstrations,
-            software training and implementation to improve
-            product adoption.
-          </p>
-        </div>
-
-        <!-- Achievement 5 -->
-        <div class="achievement-card">
-          <div class="achievement-number">05</div>
-          <h3>Cross-functional</h3>
-          <h4>Development Coordination</h4>
-          <p>
-            Coordinated with development teams to report bugs,
-            investigate technical issues and communicate
-            product improvement requirements.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
+  </section>  
 
   <div class="container">
 
