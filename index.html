@@ -23,7 +23,7 @@
   --shadow: 0 15px 45px rgba(0,0,0,.07);
 }
 
-* {
+*, *::before, *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -242,7 +242,7 @@ header {
 }
 
 .hero h2 {
-  font-size: clamp(18px, 3vw, 25px);
+  font-size: clamp(18px, 2.5vw, 22px);
   color: #cccccc;
   font-weight: 400;
   margin-bottom: 18px;
@@ -392,6 +392,22 @@ header {
 .responsibility h4 {
   font-size: 16px;
   margin-bottom: 12px;
+}
+
+.education-box {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.education-box h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.education-box p {
+  color: #555;
+  font-size: 14px;
 }
 
 .bullet-list {
@@ -548,6 +564,119 @@ header {
   background: #222;
   color: white;
   transform: translateY(-3px);
+}
+
+/* =========================
+KEY ACHIEVEMENTS SECTION
+========================= */
+
+.achievements-section {
+  padding: 100px 0;
+  background: #080808;
+  color: #ffffff;
+}
+
+.achievements-section .section-header {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.achievements-section .section-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #999999;
+  font-weight: 600;
+}
+
+.achievements-section h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 15px 0;
+  font-weight: 700;
+}
+
+.achievements-section h2 span {
+  color: #999999;
+}
+
+.achievements-section .section-header p {
+  color: #aaaaaa;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.achievement-card {
+  position: relative;
+  padding: 32px 27px;
+  background: #111111;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  transition: all 0.35s ease;
+  overflow: hidden;
+}
+
+.achievement-card:hover {
+  transform: translateY(-8px);
+  border-color: #777777;
+  background: #171717;
+}
+
+.achievement-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #666666;
+  margin-bottom: 28px;
+}
+
+.achievement-card h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.achievement-card h4 {
+  font-size: 16px;
+  color: #cccccc;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.achievement-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #999999;
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .achievements-section {
+    padding: 70px 0;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-card {
+    padding: 27px 23px;
+  }
+
+  .achievement-card h3 {
+    font-size: 26px;
+  }
 }
 
 /* =========================
@@ -778,6 +907,7 @@ footer {
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
 
@@ -802,13 +932,13 @@ footer {
       </h1>
 
       <h2>
-        Customer Support & Product Operations Professional
+        Customer Support Executive | Technical Support | SaaS Product Support | Application Troubleshooting | Customer Success | Product Operations
       </h2>
 
       <p>
-        4+ years of experience in SaaS customer support,
-        technical troubleshooting, product operations,
-        client implementation and business process improvement.
+        4+ years of experience in the automotive technology and SaaS industry, specializing in
+        customer support, technical troubleshooting, product operations, client implementation,
+        and business operations.
       </p>
 
       <div class="hero-actions">
@@ -831,407 +961,510 @@ footer {
 
 </section>
 
-<main class="container">
+<main>
 
-<!-- ABOUT -->
+  <div class="container">
 
-<section id="about" class="reveal">
+  <!-- ABOUT -->
 
-  <div class="section-label">01 / INTRODUCTION</div>
+  <section id="about" class="reveal">
 
-  <h2 class="section-title">About Me</h2>
+    <div class="section-label">01 / INTRODUCTION</div>
 
-  <div class="divider"></div>
+    <h2 class="section-title">About Me</h2>
 
-  <div class="about-card">
+    <div class="divider"></div>
 
-    <p>
-      I am a customer-focused SaaS support professional
-      with experience in the automotive technology domain.
-      My work combines customer relationship management,
-      technical troubleshooting, client onboarding,
-      product demonstrations and development coordination.
+    <div class="about-card">
+
+      <p>
+        I am a Customer Support and SaaS Product Operations professional with 4+ years of experience
+        in the automotive technology and SaaS industry, specializing in customer support, technical
+        troubleshooting, product operations, and client implementation.
+      </p>
+
+      <p>
+        Currently working at Autozilla Solutions Pvt. Ltd. (Autozilla), I work across customer support,
+        technical and product coordination, implementation, and business operations to ensure smooth
+        product adoption, efficient issue resolution, and customer satisfaction.
+      </p>
+
+      <p>
+        I have hands-on experience working with SaaS-based POS solutions, inventory management,
+        billing, invoicing, digital ordering, Smart Inward, WhatsApp Business API integrations,
+        eCommerce workflows, and automotive spare-parts business operations.
+      </p>
+
+      <div class="strength-grid">
+
+        <div class="strength">
+          <h3>Customer Support &amp; Escalations</h3>
+          <p>Managing queries, L1/L2 escalations, root cause analysis, and CRM/helpdesk workflows.</p>
+        </div>
+
+        <div class="strength">
+          <h3>Product Operations &amp; QA</h3>
+          <p>Manual, functional, and regression testing, bug documentation, API coordination, and Grafana checks.</p>
+        </div>
+
+        <div class="strength">
+          <h3>Implementation &amp; Enablement</h3>
+          <p>Client onboarding, POS &amp; digital ordering setup, ERP integrations, demos, and sales support.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIENCE -->
+
+  <section id="experience" class="reveal">
+
+    <div class="section-label">02 / CAREER</div>
+
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="divider"></div>
+
+    <div class="experience-box">
+
+      <div class="timeline">
+
+        <h3>Customer Support Executive</h3>
+
+        <p class="company">
+          Autozilla (Autozilla Solutions Pvt. Ltd.) · Hyderabad, Telangana, India
+        </p>
+
+        <p class="date">
+          MAY 2022 – PRESENT (4 YEARS 8 MONTHS)
+        </p>
+
+        <div class="responsibility-grid">
+
+          <div class="responsibility">
+            <h4>1. Customer Support &amp; Team Management</h4>
+
+            <ul class="bullet-list">
+              <li>Managing customer support operations, issue resolution, and customer communication.</li>
+              <li>Handling L1/L2 technical escalations, application troubleshooting, and root cause analysis.</li>
+              <li>Supporting team training, knowledge sharing, and improving CRM/helpdesk processes.</li>
+            </ul>
+          </div>
+
+          <div class="responsibility">
+            <h4>2. Product Operations &amp; Technical Support</h4>
+
+            <ul class="bullet-list">
+              <li>Troubleshooting SaaS applications and coordinating bug fixes with development teams.</li>
+              <li>Performing manual, functional, and regression testing for product validation.</li>
+              <li>Identifying and documenting bugs with reproduction steps and expected results.</li>
+              <li>Coordinating API-related issues, feature enhancements, KB articles, user guides, release updates, and Grafana investigations.</li>
+            </ul>
+          </div>
+
+          <div class="responsibility">
+            <h4>3. Client Implementation &amp; ERP Integration</h4>
+
+            <ul class="bullet-list">
+              <li>Managing client onboarding, application configuration, product demos, and implementation support.</li>
+              <li>Coordinating POS implementations and digital ordering workflows.</li>
+              <li>Supporting data flow validation and integration troubleshooting across platforms.</li>
+            </ul>
+          </div>
+
+          <div class="responsibility">
+            <h4>4. Training, Business Development &amp; Automotive SaaS</h4>
+
+            <ul class="bullet-list">
+              <li>Conducting customer/internal training and supporting sales teams with technical demos.</li>
+              <li>Supporting automotive ERP modules: inventory, purchase, inward, sales, billing, reporting, Smart Inward, and Cash Flow.</li>
+              <li>Supporting eShop operations, WhatsApp Business API / WATI workflows, catalogues, and procurement integrations.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="education-box">
+          <h4>Education</h4>
+          <p><strong>Dr. B.R. Ambedkar University, Etcherla</strong> — Bachelor of Science (B.Sc.), Chemistry (April 2013 – May 2016)</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+
+  <section id="skills" class="reveal">
+
+    <div class="section-label">03 / EXPERTISE</div>
+
+    <h2 class="section-title">Skills &amp; Expertise</h2>
+
+    <div class="divider"></div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <h3>Customer Support &amp; Operations</h3>
+
+        <div class="skill-tags">
+          <span>Customer Support</span>
+          <span>Customer Success</span>
+          <span>SaaS Product Support</span>
+          <span>Application Troubleshooting</span>
+          <span>L1/L2 Escalations</span>
+          <span>Root Cause Analysis</span>
+          <span>Requirements Gathering</span>
+          <span>Product Operations</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3>Testing, APIs &amp; Data</h3>
+
+        <div class="skill-tags">
+          <span>Bug Tracking</span>
+          <span>Manual Testing</span>
+          <span>Functional &amp; Regression Testing</span>
+          <span>Feature Validation</span>
+          <span>Postman</span>
+          <span>Swagger (OpenAPI)</span>
+          <span>REST API Basics</span>
+          <span>SQL Basics</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3>Implementation &amp; Domain</h3>
+
+        <div class="skill-tags">
+          <span>Automotive ERP</span>
+          <span>Client Onboarding</span>
+          <span>POS Implementation</span>
+          <span>Billing &amp; Invoicing</span>
+          <span>Inventory Management</span>
+          <span>WhatsApp Business API</span>
+          <span>Product Demos &amp; Training</span>
+          <span>Documentation</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects" class="reveal">
+
+    <div class="section-label">04 / SELECTED WORK</div>
+
+    <h2 class="section-title">Projects &amp; Practical Experience</h2>
+
+    <div class="divider"></div>
+
+    <p class="section-description">
+      Practical experience in SaaS product implementation,
+      customer operations, technical support and digital solutions.
     </p>
 
-    <p>
-      At Autozilla Solutions Pvt. Ltd., I work across
-      customer support, product operations, implementation
-      and business operations to ensure smooth product
-      adoption and customer satisfaction.
-    </p>
+    <div class="projects-grid">
 
-    <p>
-      I have hands-on experience with automotive POS,
-      inventory management, billing, digital ordering,
-      Smart Inward, WhatsApp integration and eCommerce
-      workflows.
-    </p>
+      <div class="project-card">
+        <div class="project-number">PROJECT 01</div>
 
-    <div class="strength-grid">
+        <h3>Sparix POS Implementation</h3>
 
-      <div class="strength">
-        <h3>Customer Experience</h3>
-        <p>Customer relationship management, escalations
-        and issue resolution.</p>
+        <p>
+          Supported the implementation and onboarding
+          of a cloud-based POS solution for automotive
+          spare-parts retailers and distributors.
+        </p>
+
+        <ul class="bullet-list">
+          <li>Managed customer account setup.</li>
+          <li>Trained users on billing and inventory.</li>
+          <li>Assisted with Excel uploads and migration.</li>
+          <li>Prepared product documentation.</li>
+        </ul>
       </div>
 
-      <div class="strength">
-        <h3>Product Operations</h3>
-        <p>Product testing, requirements, development
-        coordination and improvements.</p>
+      <div class="project-card">
+        <div class="project-number">PROJECT 02</div>
+
+        <h3>AI-Based Smart Inward</h3>
+
+        <p>
+          Supported an AI-powered invoice extraction
+          and inventory inwarding solution.
+        </p>
+
+        <ul class="bullet-list">
+          <li>Validated extracted invoice information.</li>
+          <li>Identified extraction and valuation issues.</li>
+          <li>Collected customer feedback.</li>
+          <li>Supported validation rule improvements.</li>
+          <li>Assisted with Tally, Busy and Wings workflows.</li>
+        </ul>
       </div>
 
-      <div class="strength">
-        <h3>Implementation</h3>
-        <p>Client onboarding, product demos and
-        customer training.</p>
+      <div class="project-card">
+        <div class="project-number">PROJECT 03</div>
+
+        <h3>WhatsApp Business Integration</h3>
+
+        <p>
+          Coordinated customer onboarding and implementation
+          of WhatsApp Business communication workflows.
+        </p>
+
+        <ul class="bullet-list">
+          <li>Supported Meta Business account setup.</li>
+          <li>Coordinated OTP and number verification.</li>
+          <li>Prepared customer onboarding documentation.</li>
+          <li>Supported message template approvals.</li>
+          <li>Identified automation requirements.</li>
+        </ul>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">PROJECT 04</div>
+
+        <h3>Payment Gateway &amp; eCommerce Support</h3>
+
+        <p>
+          Coordinated payment gateway requirements
+          and customer support for digital ordering platforms.
+        </p>
+
+        <ul class="bullet-list">
+          <li>Coordinated payment gateway discussions.</li>
+          <li>Collected website requirements.</li>
+          <li>Followed up with internal and external teams.</li>
+          <li>Supported payment and refund queries.</li>
+        </ul>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">PROJECT 05</div>
+
+        <h3>Product Testing &amp; UI/UX Improvements</h3>
+
+        <p>
+          Contributed customer-driven feedback and
+          workflow validation to improve product usability.
+        </p>
+
+        <ul class="bullet-list">
+          <li>Performed manual testing.</li>
+          <li>Reported functional issues.</li>
+          <li>Validated inventory and invoice workflows.</li>
+          <li>Identified customer search usability gaps.</li>
+          <li>Coordinated fixes with developers.</li>
+        </ul>
+      </div>
+
+      <div class="project-card">
+        <div class="project-number">PROJECT 06</div>
+
+        <h3>ERP Integration &amp; Digital Ordering</h3>
+
+        <p>
+          Coordinated customer and technical discussions
+          for ERP and digital ordering integration.
+        </p>
+
+        <ul class="bullet-list">
+          <li>Discussed customer data requirements.</li>
+          <li>Coordinated sales order integration needs.</li>
+          <li>Discussed order status update workflows.</li>
+          <li>Translated business requirements into
+          implementation points.</li>
+        </ul>
       </div>
 
     </div>
 
+  </section>
+
+  <!-- TOOLS -->
+
+  <section id="tools" class="reveal">
+
+    <div class="section-label">05 / TECHNOLOGY</div>
+
+    <h2 class="section-title">Tools &amp; Platforms</h2>
+
+    <div class="divider"></div>
+
+    <div class="tools-container">
+      <span class="tool">Zoho Desk</span>
+      <span class="tool">Zoho CRM</span>
+      <span class="tool">Grafana</span>
+      <span class="tool">WATI</span>
+      <span class="tool">Postman</span>
+      <span class="tool">Swagger (OpenAPI)</span>
+      <span class="tool">SQL (Basics)</span>
+      <span class="tool">ChatGPT</span>
+      <span class="tool">Magento</span>
+      <span class="tool">Microsoft Excel</span>
+    </div>
+
+  </section>
+
   </div>
 
-</section>
+  <!-- =========================
+       KEY ACHIEVEMENTS SECTION
+  ========================= -->
 
-<!-- EXPERIENCE -->
+  <section id="achievements" class="achievements-section reveal">
 
-<section id="experience" class="reveal">
+    <div class="container">
 
-  <div class="section-label">02 / CAREER</div>
+      <div class="section-header">
+        <span class="section-label">CAREER HIGHLIGHTS</span>
+        <h2>Key <span>Achievements</span></h2>
+        <p>
+          Measurable contributions and professional milestones
+          throughout my journey in SaaS customer support and
+          product operations.
+        </p>
+      </div>
 
-  <h2 class="section-title">Professional Experience</h2>
+      <div class="achievements-grid">
 
-  <div class="divider"></div>
-
-  <div class="experience-box">
-
-    <div class="timeline">
-
-      <h3>Customer Support Executive</h3>
-
-      <p class="company">
-        Autozilla Solutions Pvt. Ltd.
-      </p>
-
-      <p class="date">
-        MAY 2022 – PRESENT
-      </p>
-
-      <div class="responsibility-grid">
-
-        <div class="responsibility">
-          <h4>Customer Support & Team Coordination</h4>
-
-          <ul class="bullet-list">
-            <li>Manage customer queries and technical escalations.</li>
-            <li>Coordinate issue resolution with internal teams.</li>
-            <li>Support team training and knowledge sharing.</li>
-            <li>Improve customer communication processes.</li>
-          </ul>
+        <!-- Achievement 1 -->
+        <div class="achievement-card">
+          <div class="achievement-number">01</div>
+          <h3>1,200+</h3>
+          <h4>Customer Issues Resolved</h4>
+          <p>
+            Successfully resolved over 1,200 customer queries,
+            technical issues and support requests through
+            phone, email and WhatsApp.
+          </p>
         </div>
 
-        <div class="responsibility">
-          <h4>Product Operations & Testing</h4>
-
-          <ul class="bullet-list">
-            <li>Coordinate with developers on bugs and enhancements.</li>
-            <li>Perform manual testing and product validation.</li>
-            <li>Prepare product documentation and release updates.</li>
-            <li>Identify product gaps through customer feedback.</li>
-          </ul>
+        <!-- Achievement 2 -->
+        <div class="achievement-card">
+          <div class="achievement-number">02</div>
+          <h3>3 Sales</h3>
+          <h4>Product Demonstration Conversions</h4>
+          <p>
+            Contributed to three sales conversions through
+            product demonstrations and customer engagement
+            activities.
+          </p>
         </div>
 
-        <div class="responsibility">
-          <h4>Client Implementation & Training</h4>
-
-          <ul class="bullet-list">
-            <li>Manage customer onboarding and configuration.</li>
-            <li>Conduct product training.</li>
-            <li>Coordinate POS and digital ordering implementations.</li>
-            <li>Discuss ERP integration requirements with clients.</li>
-          </ul>
+        <!-- Achievement 3 -->
+        <div class="achievement-card">
+          <div class="achievement-number">03</div>
+          <h3>₹3,47,292</h3>
+          <h4>Business Generated</h4>
+          <p>
+            Contributed to spare-parts business generation
+            through four months of field visits and customer
+            engagement activities.
+          </p>
         </div>
 
-        <div class="responsibility">
-          <h4>Automotive SaaS Operations</h4>
+        <!-- Achievement 4 -->
+        <div class="achievement-card">
+          <div class="achievement-number">04</div>
+          <h3>Client Success</h3>
+          <h4>Customer Onboarding &amp; Training</h4>
+          <p>
+            Supported customer onboarding, POS demonstrations,
+            software training and implementation to improve
+            product adoption.
+          </p>
+        </div>
 
-          <ul class="bullet-list">
-            <li>Support inventory, billing, purchase and sales workflows.</li>
-            <li>Work with Smart Inward and Cash Flow modules.</li>
-            <li>Support eCommerce orders and payment queries.</li>
-            <li>Coordinate WhatsApp communication workflows.</li>
-          </ul>
+        <!-- Achievement 5 -->
+        <div class="achievement-card">
+          <div class="achievement-number">05</div>
+          <h3>Cross-functional</h3>
+          <h4>Development Coordination</h4>
+          <p>
+            Coordinated with development teams to report bugs,
+            investigate technical issues and communicate
+            product improvement requirements.
+          </p>
         </div>
 
       </div>
 
     </div>
 
-  </div>
+  </section>
 
-</section>
+  <div class="container">
 
-<!-- SKILLS -->
+  <!-- CONTACT -->
 
-<section id="skills" class="reveal">
+  <section id="contact" class="reveal">
 
-  <div class="section-label">03 / EXPERTISE</div>
-
-  <h2 class="section-title">Skills & Expertise</h2>
-
-  <div class="divider"></div>
-
-  <div class="skills-grid">
-
-    <div class="skill-card">
-      <h3>Customer Support</h3>
-
-      <div class="skill-tags">
-        <span>Customer Support</span>
-        <span>SaaS Support</span>
-        <span>Troubleshooting</span>
-        <span>Escalation Handling</span>
-        <span>Customer Training</span>
-      </div>
-    </div>
-
-    <div class="skill-card">
-      <h3>Product Operations</h3>
-
-      <div class="skill-tags">
-        <span>Manual Testing</span>
-        <span>Product Operations</span>
-        <span>Requirement Gathering</span>
-        <span>UAT Support</span>
-        <span>Release Coordination</span>
-      </div>
-    </div>
-
-    <div class="skill-card">
-      <h3>Implementation</h3>
-
-      <div class="skill-tags">
-        <span>Client Onboarding</span>
-        <span>POS Implementation</span>
-        <span>ERP Coordination</span>
-        <span>Documentation</span>
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
-<!-- PROJECTS -->
-
-<section id="projects" class="reveal">
-
-  <div class="section-label">04 / SELECTED WORK</div>
-
-  <h2 class="section-title">Projects & Practical Experience</h2>
-
-  <div class="divider"></div>
-
-  <p class="section-description">
-    Practical experience in SaaS product implementation,
-    customer operations, technical support and digital solutions.
-  </p>
-
-  <div class="projects-grid">
-
-    <div class="project-card">
-      <div class="project-number">PROJECT 01</div>
-
-      <h3>Sparix POS Implementation</h3>
-
-      <p>
-        Supported the implementation and onboarding
-        of a cloud-based POS solution for automotive
-        spare-parts retailers and distributors.
-      </p>
-
-      <ul class="bullet-list">
-        <li>Managed customer account setup.</li>
-        <li>Trained users on billing and inventory.</li>
-        <li>Assisted with Excel uploads and migration.</li>
-        <li>Prepared product documentation.</li>
-      </ul>
-    </div>
-
-    <div class="project-card">
-      <div class="project-number">PROJECT 02</div>
-
-      <h3>AI-Based Smart Inward</h3>
-
-      <p>
-        Supported an AI-powered invoice extraction
-        and inventory inwarding solution.
-      </p>
-
-      <ul class="bullet-list">
-        <li>Validated extracted invoice information.</li>
-        <li>Identified extraction and valuation issues.</li>
-        <li>Collected customer feedback.</li>
-        <li>Supported validation rule improvements.</li>
-        <li>Assisted with Tally, Busy and Wings workflows.</li>
-      </ul>
-    </div>
-
-    <div class="project-card">
-      <div class="project-number">PROJECT 03</div>
-
-      <h3>WhatsApp Business Integration</h3>
-
-      <p>
-        Coordinated customer onboarding and implementation
-        of WhatsApp Business communication workflows.
-      </p>
-
-      <ul class="bullet-list">
-        <li>Supported Meta Business account setup.</li>
-        <li>Coordinated OTP and number verification.</li>
-        <li>Prepared customer onboarding documentation.</li>
-        <li>Supported message template approvals.</li>
-        <li>Identified automation requirements.</li>
-      </ul>
-    </div>
-
-    <div class="project-card">
-      <div class="project-number">PROJECT 04</div>
-
-      <h3>Payment Gateway & eCommerce Support</h3>
-
-      <p>
-        Coordinated payment gateway requirements
-        and customer support for digital ordering platforms.
-      </p>
-
-      <ul class="bullet-list">
-        <li>Coordinated payment gateway discussions.</li>
-        <li>Collected website requirements.</li>
-        <li>Followed up with internal and external teams.</li>
-        <li>Supported payment and refund queries.</li>
-      </ul>
-    </div>
-
-    <div class="project-card">
-      <div class="project-number">PROJECT 05</div>
-
-      <h3>Product Testing & UI/UX Improvements</h3>
-
-      <p>
-        Contributed customer-driven feedback and
-        workflow validation to improve product usability.
-      </p>
-
-      <ul class="bullet-list">
-        <li>Performed manual testing.</li>
-        <li>Reported functional issues.</li>
-        <li>Validated inventory and invoice workflows.</li>
-        <li>Identified customer search usability gaps.</li>
-        <li>Coordinated fixes with developers.</li>
-      </ul>
-    </div>
-
-    <div class="project-card">
-      <div class="project-number">PROJECT 06</div>
-
-      <h3>ERP Integration & Digital Ordering</h3>
-
-      <p>
-        Coordinated customer and technical discussions
-        for ERP and digital ordering integration.
-      </p>
-
-      <ul class="bullet-list">
-        <li>Discussed customer data requirements.</li>
-        <li>Coordinated sales order integration needs.</li>
-        <li>Discussed order status update workflows.</li>
-        <li>Translated business requirements into
-        implementation points.</li>
-      </ul>
-    </div>
-
-  </div>
-
-</section>
-
-<!-- TOOLS -->
-
-<section id="tools" class="reveal">
-
-  <div class="section-label">05 / TECHNOLOGY</div>
-
-  <h2 class="section-title">Tools & Platforms</h2>
-
-  <div class="divider"></div>
-
-  <div class="tools-container">
-    <span class="tool">Zoho Desk</span>
-    <span class="tool">Zoho CRM</span>
-    <span class="tool">Grafana</span>
-    <span class="tool">WATI</span>
-    <span class="tool">Magento</span>
-    <span class="tool">Microsoft Excel</span>
-  </div>
-
-</section>
-
-<!-- CONTACT -->
-
-<section id="contact" class="reveal">
-
-  <div class="contact-section">
-
-    <div>
-      <div class="section-label" style="color:#aaa">
-        06 / GET IN TOUCH
-      </div>
-
-      <h2>Let's Build Something Meaningful.</h2>
-
-      <p>
-        Open to opportunities in Customer Support Leadership,
-        SaaS Product Operations, Technical Support and
-        Client Implementation.
-      </p>
-    </div>
-
-    <div class="contact-details">
+    <div class="contact-section">
 
       <div>
-        <strong>Email</strong>
-        <a href="mailto:prudhvi.gajarao@gmail.com">
-          prudhvi.gajarao@gmail.com
-        </a>
+        <div class="section-label" style="color:#aaa">
+          06 / GET IN TOUCH
+        </div>
+
+        <h2>Let's Build Something Meaningful.</h2>
+
+        <p>
+          Open to opportunities in Customer Support Leadership,
+          SaaS Product Operations, Technical Support and
+          Client Implementation.
+        </p>
       </div>
 
-      <div>
-        <strong>Phone</strong>
-        <a href="tel:+919398912782">
-          +91 93989 12782
-        </a>
-      </div>
+      <div class="contact-details">
 
-      <div>
-        <strong>Location</strong>
-        Srikakulam, Andhra Pradesh
-      </div>
+        <div>
+          <strong>Email</strong>
+          <a href="mailto:prudhvi.gajarao@gmail.com">
+            prudhvi.gajarao@gmail.com
+          </a>
+        </div>
 
-      <div>
-        <strong>LinkedIn</strong>
-        <a href="https://www.linkedin.com/in/prudhvi-gajarao-507b89269"
-           target="_blank"
-           rel="noopener noreferrer">
-          View LinkedIn Profile ↗
-        </a>
+        <div>
+          <strong>Phone</strong>
+          <a href="tel:+919398912782">
+            +91 93989 12782
+          </a>
+        </div>
+
+        <div>
+          <strong>Location</strong>
+          Srikakulam, Andhra Pradesh, India
+        </div>
+
+        <div>
+          <strong>LinkedIn</strong>
+          <a href="https://www.linkedin.com/in/prudhvi-gajarao-507b89269"
+             target="_blank"
+             rel="noopener noreferrer">
+            View LinkedIn Profile ↗
+          </a>
+        </div>
+
       </div>
 
     </div>
 
-  </div>
+  </section>
 
-</section>
+  </div>
 
 </main>
 
